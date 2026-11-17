@@ -1,4 +1,4 @@
-﻿building_requirement_dragon_nest = {
+﻿POD_building_requirement_dragon_nest = {
 	custom_tooltip = {
 		text = POD_requirements_dragon_nest
 		POD_middle_kingdom_splat_trigger = yes
@@ -6,6 +6,6 @@
 			NOT = { has_trait = shih }
 			has_trait = dhampyr
 		}
-		building_requirement_wutian = no
+		POD_building_requirement_wutian = no
 	}
 }
